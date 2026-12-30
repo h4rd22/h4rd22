@@ -2,8 +2,6 @@
 
 Estudante de Sistemas de Informação no Mackenzie, em São Paulo. Procuro meu primeiro estágio em TI.
 
-Estou no começo e aprendo melhor construindo: cada projeto abaixo é pequeno, roda no terminal e tem um README curto explicando as decisões.
-
 ### Projetos
 
 **[PyInvest](https://github.com/h4rd22/pyinvest)** · Python<br>
