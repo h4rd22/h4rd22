@@ -1,4 +1,7 @@
-<img src="topo.png" width="100%" alt="Alexandre Davison. Sistemas de Informação, Mackenzie.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="topo-escuro.png">
+  <img src="topo-claro.png" width="100%" alt="Alexandre Davison. Sistemas de Informação, Mackenzie.">
+</picture>
 
 <br>
 
