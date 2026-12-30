@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="topo-escuro.png">
-  <img src="topo-claro.png" width="100%" alt="Alexandre Davison. Sistemas de Informação - Universidade Presbiteriana Mackenzie (Higienópolis).">
+  <source media="(prefers-color-scheme: dark)" srcset="cabecalho-escuro.png">
+  <img src="cabecalho-claro.png" width="100%" alt="Alexandre Davison. Sistemas de Informação - Universidade Presbiteriana Mackenzie (Higienópolis).">
 </picture>
 
 <br>
